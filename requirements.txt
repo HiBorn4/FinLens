@@ -1,0 +1,25 @@
+# FinLens — Core Dependencies
+# Python 3.10+
+
+# Web Framework & UI
+streamlit>=1.35.0
+
+# AI / LLM
+openai>=1.30.0          # Azure OpenAI SDK
+
+# Web Scraping & Search
+firecrawl-py>=0.0.16    # Firecrawl web scraping
+requests>=2.31.0        # HTTP client
+
+# Async HTTP
+aiohttp>=3.9.0
+
+# Data Processing
+pandas>=2.1.0
+pydantic>=2.0.0
+
+# PDF Export
+fpdf2>=2.7.0
+
+# Environment
+python-dotenv>=1.0.0

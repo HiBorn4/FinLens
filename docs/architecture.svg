@@ -1,0 +1,91 @@
+<svg width="800" height="560" viewBox="0 0 800 560" xmlns="http://www.w3.org/2000/svg" style="background:#0D1117;font-family:Inter,sans-serif;">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#8B949E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .box { fill:#161B22; stroke:#21262D; stroke-width:1; rx:8; }
+      .label { font-size:13px; font-weight:600; }
+      .sub { font-size:11px; font-weight:400; fill:#8B949E; }
+      .tier { font-size:10px; font-weight:500; fill:#484F58; }
+      .teal  { fill:#0D4032; stroke:#00D4AA; stroke-width:1; }
+      .purple{ fill:#1D1052; stroke:#7B8FF8; stroke-width:1; }
+      .amber { fill:#3D2200; stroke:#D97706; stroke-width:1; }
+      .coral { fill:#3D1210; stroke:#F25555; stroke-width:1; }
+      .teal-t  { fill:#00D4AA; }
+      .purple-t{ fill:#A5AEFF; }
+      .amber-t { fill:#FBBF24; }
+      .coral-t { fill:#FCA5A5; }
+      .leader { stroke:#484F58; stroke-width:0.8; stroke-dasharray:4 3; fill:none; }
+    </style>
+  </defs>
+
+  <!-- Tier labels -->
+  <text class="tier" x="28" y="82">INPUT</text>
+  <text class="tier" x="28" y="195">NLP</text>
+  <text class="tier" x="28" y="306">SEARCH</text>
+  <text class="tier" x="28" y="405">EXTRACT</text>
+  <text class="tier" x="28" y="490">OUTPUT</text>
+
+  <!-- Row 1: User Query -->
+  <rect x="252" y="52" width="296" height="52" rx="8" class="teal"/>
+  <text class="label teal-t" x="400" y="74" text-anchor="middle">User query</text>
+  <text class="sub" x="400" y="92" text-anchor="middle">Natural language financial question</text>
+
+  <!-- Arrow 1→2 -->
+  <line x1="400" y1="104" x2="400" y2="148" stroke="#8B949E" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <!-- Row 2: Entity Extraction -->
+  <rect x="170" y="148" width="460" height="56" rx="8" class="purple"/>
+  <text class="label purple-t" x="400" y="170" text-anchor="middle">Azure OpenAI — Entity Extraction</text>
+  <text class="sub" x="400" y="188" text-anchor="middle">Company name · Report type · Fiscal year(s)</text>
+
+  <!-- Arrows 2→3 -->
+  <path d="M310 204 L240 248" stroke="#8B949E" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+  <path d="M490 204 L560 248" stroke="#8B949E" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- Row 3: Serper + Firecrawl -->
+  <rect x="110" y="248" width="226" height="56" rx="8" class="amber"/>
+  <text class="label amber-t" x="223" y="270" text-anchor="middle">Serper API</text>
+  <text class="sub" x="223" y="288" text-anchor="middle">Google Search — find URLs</text>
+
+  <rect x="464" y="248" width="226" height="56" rx="8" class="amber"/>
+  <text class="label amber-t" x="577" y="270" text-anchor="middle">Firecrawl</text>
+  <text class="sub" x="577" y="288" text-anchor="middle">Web scrape — extract data</text>
+
+  <text class="sub" x="223" y="316" text-anchor="middle" style="fill:#6E4C0A;">moneycontrol · screener.in</text>
+
+  <!-- Arrows 3→4 -->
+  <path d="M223 304 L223 356 L400 356" stroke="#8B949E" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+  <path d="M577 304 L577 356 L400 356" stroke="#8B949E" stroke-width="1" fill="none"/>
+
+  <!-- Row 4: LLM Report -->
+  <rect x="170" y="356" width="460" height="56" rx="8" class="coral"/>
+  <text class="label coral-t" x="400" y="378" text-anchor="middle">Azure OpenAI GPT-4 — Report Generation</text>
+  <text class="sub" x="400" y="396" text-anchor="middle">Cross-validate · normalise · format markdown table</text>
+
+  <!-- Arrow 4→5 -->
+  <line x1="400" y1="412" x2="400" y2="446" stroke="#8B949E" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <!-- Row 5: Outputs -->
+  <rect x="100" y="446" width="160" height="46" rx="8" class="teal"/>
+  <text class="label teal-t" x="180" y="466" text-anchor="middle">Streamlit UI</text>
+  <text class="sub" x="180" y="482" text-anchor="middle">Chat interface</text>
+
+  <rect x="320" y="446" width="160" height="46" rx="8" class="teal"/>
+  <text class="label teal-t" x="400" y="466" text-anchor="middle">CSV export</text>
+  <text class="sub" x="400" y="482" text-anchor="middle">Structured tables</text>
+
+  <rect x="540" y="446" width="160" height="46" rx="8" class="teal"/>
+  <text class="label teal-t" x="620" y="466" text-anchor="middle">PDF export</text>
+  <text class="sub" x="620" y="482" text-anchor="middle">Formatted report</text>
+
+  <!-- Connector fans from row 4 to outputs -->
+  <path d="M280 446 L180 492" stroke="#8B949E" stroke-width="0.8" fill="none"/>
+  <path d="M520 446 L620 492" stroke="#8B949E" stroke-width="0.8" fill="none"/>
+
+  <!-- Side annotation -->
+  <line class="leader" x1="630" y1="384" x2="680" y2="384"/>
+  <text class="sub" x="686" y="380" style="fill:#484F58;">Output Data/</text>
+  <text class="sub" x="686" y="394" style="fill:#484F58;">.md saved</text>
+</svg>

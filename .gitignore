@@ -1,0 +1,30 @@
+# Environment
+.env
+*.env
+
+# Output data (generated at runtime)
+Output Data/
+Scraped Data/
+*.md.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Streamlit
+.streamlit/secrets.toml
