@@ -5,7 +5,7 @@ from financial_chatbot import run_financial_chatbot
 load_dotenv()
 
 st.set_page_config(
-    page_title="FinLens — AI Financial Intelligence",
+    page_title="FinLens - AI Financial Intelligence",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded",

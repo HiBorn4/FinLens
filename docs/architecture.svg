@@ -37,7 +37,7 @@
 
   <!-- Row 2: Entity Extraction -->
   <rect x="170" y="148" width="460" height="56" rx="8" class="purple"/>
-  <text class="label purple-t" x="400" y="170" text-anchor="middle">Azure OpenAI — Entity Extraction</text>
+  <text class="label purple-t" x="400" y="170" text-anchor="middle">Azure OpenAI - Entity Extraction</text>
   <text class="sub" x="400" y="188" text-anchor="middle">Company name · Report type · Fiscal year(s)</text>
 
   <!-- Arrows 2→3 -->
@@ -47,11 +47,11 @@
   <!-- Row 3: Serper + Firecrawl -->
   <rect x="110" y="248" width="226" height="56" rx="8" class="amber"/>
   <text class="label amber-t" x="223" y="270" text-anchor="middle">Serper API</text>
-  <text class="sub" x="223" y="288" text-anchor="middle">Google Search — find URLs</text>
+  <text class="sub" x="223" y="288" text-anchor="middle">Google Search - find URLs</text>
 
   <rect x="464" y="248" width="226" height="56" rx="8" class="amber"/>
   <text class="label amber-t" x="577" y="270" text-anchor="middle">Firecrawl</text>
-  <text class="sub" x="577" y="288" text-anchor="middle">Web scrape — extract data</text>
+  <text class="sub" x="577" y="288" text-anchor="middle">Web scrape - extract data</text>
 
   <text class="sub" x="223" y="316" text-anchor="middle" style="fill:#6E4C0A;">moneycontrol · screener.in</text>
 
@@ -61,7 +61,7 @@
 
   <!-- Row 4: LLM Report -->
   <rect x="170" y="356" width="460" height="56" rx="8" class="coral"/>
-  <text class="label coral-t" x="400" y="378" text-anchor="middle">Azure OpenAI GPT-4 — Report Generation</text>
+  <text class="label coral-t" x="400" y="378" text-anchor="middle">Azure OpenAI GPT-4 - Report Generation</text>
   <text class="sub" x="400" y="396" text-anchor="middle">Cross-validate · normalise · format markdown table</text>
 
   <!-- Arrow 4→5 -->

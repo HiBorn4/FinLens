@@ -1,4 +1,4 @@
-# FinLens — Core Dependencies
+# FinLens - Core Dependencies
 # Python 3.10+
 
 # Web Framework & UI
