@@ -350,6 +350,6 @@ git push origin feature/your-feature
 
 <div align="center">
 
-Built with ☕ and curiosity · [Connect on LinkedIn](https://linkedin.com/in/aryan-shirke) · [Portfolio](https://aryanshirke.me)
+Built with ☕ and curiosity · [Connect on LinkedIn](https://linkedin.com/in/aryan-shirke) · [Portfolio](https://aryanshirke.com)
 
 </div>
